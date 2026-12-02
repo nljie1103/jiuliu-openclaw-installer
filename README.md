@@ -27,7 +27,7 @@ OpenClaw 本身已经提供很完整的安装体系，但对第一次接触的�
 仓库公开后可以直接：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nljie1103/jiuliu/master/openclaw-easy.sh -o openclaw-easy.sh
+curl -fsSL https://raw.githubusercontent.com/nljie1103/jiuliu-openclaw-installer/master/openclaw-easy.sh -o openclaw-easy.sh
 chmod +x openclaw-easy.sh
 ./openclaw-easy.sh
 ```

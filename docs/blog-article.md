@@ -353,13 +353,13 @@ Docker Hub 官方镜像当然也可以，但脚本默认使用 OpenClaw 文档�
 项目代码放在我的 GitHub：
 
 ```text
-https://github.com/nljie1103/jiuliu
+https://github.com/nljie1103/jiuliu-openclaw-installer
 ```
 
 仓库公开后可以：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nljie1103/jiuliu/master/openclaw-easy.sh -o openclaw-easy.sh
+curl -fsSL https://raw.githubusercontent.com/nljie1103/jiuliu-openclaw-installer/master/openclaw-easy.sh -o openclaw-easy.sh
 chmod +x openclaw-easy.sh
 ./openclaw-easy.sh
 ```

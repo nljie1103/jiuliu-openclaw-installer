@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Jiuliu OpenClaw Easy Installer
-# https://github.com/nljie1103/jiuliu
+# https://github.com/nljie1103/jiuliu-openclaw-installer
 #
 # 一个面向中文用户的 OpenClaw 上层安装/管理器。
 # 核心原则：不重打包 OpenClaw，不使用非官方镜像；本地安装调用 openclaw.ai 官方安装器，
